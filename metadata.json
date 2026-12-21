@@ -1,0 +1,10 @@
+{
+  "name": "SEL 對話教練",
+  "description": "A Social Emotional Learning voice coach using Gemini Live API",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
